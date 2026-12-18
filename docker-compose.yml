@@ -1,0 +1,3 @@
+services:
+  python-fastapi:
+    build: ./services/python-fastapi

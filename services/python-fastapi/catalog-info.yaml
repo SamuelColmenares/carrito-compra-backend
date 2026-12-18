@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: carrito-compra-backend-python-fastapi
+  description: Componente Python/FastAPI de carrito-compra-backend.
+  tags:
+  - architecture
+  - monorepo
+  annotations:
+    github.com/project-slug: SamuelColmenares/carrito-compra-backend
+    backstage.io/techdocs-ref: dir:../..
+spec:
+  type: service
+  lifecycle: developing
+  owner: group:default/company
+  system: ecommerce
+  providesApis:
+  - api:carrito-compra-backend-api

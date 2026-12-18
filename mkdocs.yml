@@ -1,0 +1,4 @@
+site_name: carrito-compra-backend
+docs_dir: docs
+nav:
+  - Inicio: index.md

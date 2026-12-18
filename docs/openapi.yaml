@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info:
+  title: carrito-compra-backend API
+  version: 1.0.0
+paths:
+  /health:
+    get:
+      summary: Comprueba el estado del servicio
+      responses:
+        '200':
+          description: Servicio disponible

@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: ecommerce
+  description: microservicio de carrito de compra
+spec:
+  owner: group:default/company
+---
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: carrito-compra-backend-components
+  description: Ubicaciones de componentes de carrito-compra-backend.
+spec:
+  type: url
+  targets:
+  - ./services/python-fastapi/catalog-info.yaml
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: carrito-compra-backend-api
+  description: Contrato API de carrito-compra-backend.
+spec:
+  type: openapi
+  lifecycle: developing
+  owner: group:default/company
+  system: ecommerce
+  definition:
+    $text: ./docs/openapi.yaml
